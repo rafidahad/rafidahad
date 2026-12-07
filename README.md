@@ -1,100 +1,112 @@
-<h1 align="center">Hi, I'm Rafid 👋</h1>
+<div align="center">
 
-<p align="center">
-  <b>Full-Stack Developer · Robotics Enthusiast · Embedded Engineer</b><br>
-  Shipping production web apps, Embedded systems, and workflow automations from  Dhaka 🇧🇩
-</p>
+# Hi, I'm Mohammad Rafid Ahad 👋
 
-<p align="center">
-  <a href="mailto:mohammad.rafidahad@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/mohammad-rafid-ahad-41b807349/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white"></a>
-  <a href="https://rafidahad.me/"><img src="https://img.shields.io/badge/Portfolio-22C55E?style=flat&logo=googlechrome&logoColor=white"></a>
-  <a href="https://www.facebook.com/rafid.ahad.7"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white"></a>
-  <a href="https://www.instagram.com/__raf.id227"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white"></a>
-</p>
-
----
-
-### About
-
-I build end-to-end products — from comprehensive full-stack web platforms and cross-platform mobile apps to agentic LLM systems and complex automations that replace manual work.
-
-* 🎓 BSc in Computer Science & Engineering @ **Ahsanullah University of Science and Technology**
-* 🤖 Director of the Embedded System Wing @ **AUST Robotics Club (AUSTRC)**
-* 🔧 Co-founder @ **SimpliDigify** — AI automation & web dev agency
-* 🛒 Founder @ **Abstract Goodies** — e-commerce gift shop
-* 💼 **Open to roles:** Full-Stack Developer · AI Engineering · Backend · Automation
-
----
-
-### Tech Stack
-
-**Languages** — Python · JavaScript · TypeScript · C++ · C#
-
-**Frontend** — React · Next.js · Tailwind CSS · Flutter
-
-**Backend** — Node.js · Express.js · FastAPI · Flask · Django/DRF · ASP.NET Core
-
-**Databases** — PostgreSQL · MongoDB · MySQL · Firebase
-
-**Data & AI** — Pandas · NumPy · Power BI · Tableau · LangGraph · CrewAI
-
-**Agentic Tools** — Claude Code · Cursor · Antigravity · GitHub Copilot
-
-**Cloud & Automation** — AWS · Azure · DigitalOcean · Vercel · Netlify · Heroku · Terraform · n8n · Zapier · Make
-
----
-
-### Featured Projects
-
-🎓 **AUST GREENLOOP** — Campus resource marketplace
-Peer-to-peer academic material sharing with real-time SignalR messaging, AI-powered search, and optimistic concurrency control.
-`React 19 (Vite)` `ASP.NET Core 10.0` `PostgreSQL (EF Core)` `Elasticsearch` `Docker`
-
-🛒 **Shohoj Cart Engine** — Full-stack e-commerce management
-Comprehensive inventory control with BOM tracking, automated cost calculations, and integrated Meta Pixel/GTM analytics.
-`Next.js 15` `TypeScript` `PostgreSQL` `Prisma` `JWT`
-
-🏬 **Shohoj Cart CMS** — Retail commerce CMS
-Offline-capable POS system, multi-warehouse inventory management, and an AI-driven assistant for demand forecasting.
-`React 18` `Laravel 10` `MySQL 8` `Redis` `Docker`
-
-🐾 **Furry Friends** — Pet social network & marketplace
-Interactive content sharing, geolocation-based adoption facility mapping, and community-driven rescue boards.
-`MongoDB` `Express.js` `React` `Node.js`
-
-💊 **Med Nao** — Health & medication management app
-Cross-platform app featuring automated reminders, centralized family profiles, and real-time messaging.
-`Flutter` `Firebase Auth` `Realtime Database` `Cloud Storage`
-
-🌱 **Eco Shield Grid** — IoT smart farming dashboard
-Real-time environmental sensor data visualization and automated API key generation for secure edge node authentication.
-`Next.js` `PostgreSQL` `NeonDB` `Vercel`
-
-🎮 **Swing Whiz** — 2D physics-based game
-Realistic physics simulations featuring dynamic anchor-to-anchor player swinging mechanics.
-`C` `C++` `iGraphics` `Visual Studio`
-
----
-
-### Currently
-
-* 📚 Planning an undergraduate thesis focused on edge-based AI and IoT systems
-* 🛠️ Building agentic systems with structured LangGraph and CrewAI workflows
-* 🌐 Expanding multi-tenant architecture capabilities for dynamic SaaS applications
-
----
-
-### Get in Touch
+**Full-Stack & Applied AI Engineer**  
+Shipping production web platforms, agentic AI workflows, and containerized backends from Dhaka, Bangladesh (`UTC+6` · EU/UK & US East Overlap)
 
 <p>
-  📧 <a href="mailto:mohammad.rafidahad@gmail.com">mohammad.rafidahad@gmail.com</a> &nbsp;·&nbsp;
-  🌐 <a href="https://rafidahad.me/">rafidahad.me</a> &nbsp;·&nbsp;
-  💼 <a href="https://www.linkedin.com/in/mohammad-rafid-ahad-41b807349/">LinkedIn</a> &nbsp;·&nbsp;
-  💬 <a href="https://wa.me/8801641113450">WhatsApp</a>
+  <a href="https://rafidahad.me/"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/mohammad-rafid-ahad-41b807349/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mohammad.rafidahad@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rafidahad&theme=tokyonight" height="160" alt="Repos Per Language">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rafidahad&theme=tokyonight" height="160" alt="Most Commit Language">
-</p>
+</div>
+
+---
+
+### About Me
+
+I engineer production web applications, backend APIs, and applied AI automation pipelines—owning systems end-to-end from relational schema design to Dockerized cloud deployment.
+
+- **Current Engineering Role:** Founding Full-Stack & AI Engineer at **SimpliDigify**, architecting custom SaaS apps, REST APIs, and LLM workflow automations for local and international clients.
+- **Undergraduate Research:** Building a carbon-aware serverless scheduling framework combining 5-minute workload forecasting (`Chronos-2`), grid carbon-intensity forecasting (`LightGBM`), and conformal prediction — *AUST Student Research Grant Recipient*.
+- **Education:** B.Sc. in Computer Science & Engineering at **Ahsanullah University of Science and Technology (AUST)** *(Expected May 2027)*.
+- **Open to Remote Roles:** Full-Stack Engineer · Applied AI Engineer · Backend Engineer *(available for contract sprints now and full-time starting May 2027)*.
+
+---
+
+### Featured Engineering Systems
+
+| System | What It Does & Engineering Highlights | Core Stack |
+| :--- | :--- | :--- |
+| **Shohoj Cart Engine** | Full-stack e-commerce CMS with Bill of Materials tracking, automated unit-cost calculations, JWT auth, and server-side Meta Pixel / GTM attribution. | `Next.js 15` `TypeScript` `PostgreSQL` `Prisma` |
+| **AUST GREENLOOP** | Peer-to-peer campus resource marketplace featuring real-time SignalR messaging, AI-assisted full-text search, and optimistic concurrency control. | `React 19` `ASP.NET Core` `PostgreSQL` `Elasticsearch` `Docker` |
+| **Shohoj Cart CMS** | Offline-capable retail POS and multi-warehouse inventory platform with Redis caching and an AI-driven demand forecasting assistant. | `React 18` `Laravel 10` `MySQL 8` `Redis` `Docker` |
+| **Eco Shield Grid** | Real-time environmental telemetry dashboard with automated API key provisioning for secure ESP32 edge-node authentication. | `Next.js` `PostgreSQL` `NeonDB` `Vercel` |
+
+<details>
+<summary><b>More Builds (Mobile, MERN & Systems)</b></summary>
+<br />
+
+- **Med Nao** — Cross-platform family medication tracker with automated reminders, stock alerts, and real-time group messaging (`Flutter`, `Firebase Auth`, `Realtime Database`).
+- **Furry Friends** — Pet social network and rescue marketplace with geolocation-based adoption mapping (`MongoDB`, `Express.js`, `React`, `Node.js`).
+- **Swing Whiz** — 2D physics-based swinging game built from scratch with anchor-to-anchor momentum mechanics (`C`, `C++`, `iGraphics`).
+
+</details>
+
+---
+
+### Core Technical Stack
+
+**Languages & Frameworks**  
+![TypeScript](https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=3178C6)
+![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=3776AB)
+![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![C#](https://img.shields.io/badge/C%23-18181B?style=flat-square&logo=dotnet&logoColor=512BD4)
+![C++](https://img.shields.io/badge/C++-18181B?style=flat-square&logo=cplusplus&logoColor=00599C)
+![Next.js](https://img.shields.io/badge/Next.js-18181B?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-18181B?style=flat-square&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-18181B?style=flat-square&logo=fastapi&logoColor=009688)
+![Node.js](https://img.shields.io/badge/Node.js-18181B?style=flat-square&logo=nodedotjs&logoColor=339933)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-18181B?style=flat-square&logo=dotnet&logoColor=512BD4)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-18181B?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+
+**Applied AI, Data & Automation**  
+![LangGraph](https://img.shields.io/badge/LangGraph-18181B?style=flat-square&logo=langchain&logoColor=1C3C3C)
+![CrewAI](https://img.shields.io/badge/CrewAI-18181B?style=flat-square&logo=openai&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-18181B?style=flat-square&logo=n8n&logoColor=EA4B71)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181B?style=flat-square&logo=postgresql&logoColor=4169E1)
+![Prisma](https://img.shields.io/badge/Prisma-18181B?style=flat-square&logo=prisma&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-18181B?style=flat-square&logo=redis&logoColor=DC382D)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-18181B?style=flat-square&logo=elasticsearch&logoColor=005571)
+![MongoDB](https://img.shields.io/badge/MongoDB-18181B?style=flat-square&logo=mongodb&logoColor=47A248)
+
+**Cloud & DevOps**  
+![Docker](https://img.shields.io/badge/Docker-18181B?style=flat-square&logo=docker&logoColor=2496ED)
+![AWS](https://img.shields.io/badge/AWS-18181B?style=flat-square&logo=amazonaws&logoColor=FF9900)
+![DigitalOcean](https://img.shields.io/badge/DigitalOcean-18181B?style=flat-square&logo=digitalocean&logoColor=0080FF)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-18181B?style=flat-square&logo=githubactions&logoColor=2088FF)
+![Nginx](https://img.shields.io/badge/Nginx-18181B?style=flat-square&logo=nginx&logoColor=009639)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-18181B?style=flat-square&logo=cloudflare&logoColor=F38020)
+![Terraform](https://img.shields.io/badge/Terraform-18181B?style=flat-square&logo=terraform&logoColor=7B42BC)
+![Linux](https://img.shields.io/badge/Linux-18181B?style=flat-square&logo=linux&logoColor=FCC624)
+
+---
+
+### Currently Focused On
+
+- **Research:** Finalizing multi-region carbon-aware serverless scheduling experiments and thesis publication.
+- **Systems:** Designing multi-tenant SaaS architectures with PostgreSQL, Redis, and automated CI/CD pipelines.
+- **Applied AI:** Shipping deterministic agentic workflows and evaluation harnesses with `LangGraph`, `CrewAI`, and `FastAPI`.
+
+---
+
+### GitHub Activity
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rafidahad&theme=tokyonight" height="160" alt="Repos Per Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rafidahad&theme=tokyonight" height="160" alt="Most Commit Language" />
+</div>
+
+---
+
+<div align="center">
+  <p>
+    <a href="mailto:mohammad.rafidahad@gmail.com">mohammad.rafidahad@gmail.com</a> &nbsp;·&nbsp;
+    <a href="https://rafidahad.me/">rafidahad.me</a> &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/mohammad-rafid-ahad-41b807349/">LinkedIn</a> &nbsp;·&nbsp;
+    <a href="https://wa.me/8801641113450">WhatsApp</a>
+  </p>
+  <sub>Leadership: Joint Secretary (formerly Director, Embedded Systems Wing) @ AUST Robotics Club (AUSTRC)</sub>
+</div>
